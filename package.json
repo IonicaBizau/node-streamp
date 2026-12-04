@@ -1,6 +1,6 @@
 {
   "name": "streamp",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "description": "mkdir -p combined with streams.",
   "main": "lib/index.js",
   "directories": {
